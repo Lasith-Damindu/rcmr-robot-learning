@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it with these metadata."
+title: "RCMR Robot Learning"
+abstract: >-
+  Reinforcement learning for mobile robot navigation on the Resource-Constrained Mobile Robot
+  (RCMR) platform: a lidar-based Deep Q-Network for collision-free goal reaching in ROS 2
+  Gazebo, and an offline RL pipeline that learns navigation policies from logged transitions.
+authors:
+  - name: "RCMR Platform Contributors"
+type: software
+license: MIT
+repository-code: "https://github.com/<github-user>/rcmr-robot-learning"
+keywords:
+  - resource-constrained-mobile-robot
+  - robot-navigation
+  - deep-q-network
+  - offline-reinforcement-learning
+  - ros2
+  - gazebo
